@@ -39,3 +39,6 @@ Neste GitHub você vai ver:
 
 Meu objetivo é crescer como desenvolvedor front-end, contribuindo com projetos reais, aprendendo continuamente e criando interfaces que façam sentido para pessoas — não só para máquinas.
 
+<img width="700" height="434" alt="image" src="https://github.com/user-attachments/assets/e09924ea-01e4-44db-9b3a-0cbc33bffbeb" />
+
+
