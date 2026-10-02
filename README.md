@@ -1,44 +1,30 @@
-# 👋 Olá, eu sou o Bruno
+# Bruno Carvalho
 
-Tenho 26 anos, sou estudante de **Sistemas de Informação** e desenvolvedor **Front-end**.  
-Gosto de transformar ideias em interfaces claras, modernas e funcionais — onde design e lógica conversam sem gritar um com o outro.
+**CTO e sócio na Improve** · Desenvolvimento, Inteligência Artificial e Automação de Processos
 
-## 🧠 Sobre mim
+Ajudo empresas a operar com mais eficiência. Mapeio processos, identifico gargalos e construo automações e soluções de software que eliminam trabalho manual e repetitivo.
 
-Meu foco é **desenvolvimento front-end**, com atenção especial à organização do código, responsividade e experiência do usuário.  
-Acredito que uma boa interface não é só bonita: ela guia, explica e respeita quem está usando.
+## Atuação
 
-Atualmente uso meus projetos pessoais como laboratório para evoluir tecnicamente e construir uma base sólida como desenvolvedor.
+- **Automação de processos:** fluxos que integram sistemas e executam tarefas operacionais sem intervenção manual
+- **Melhoria de processos:** diagnóstico da operação, redesenho de fluxos e redução de retrabalho
+- **IA aplicada:** uso de LLMs e agentes de IA para atendimento, análise de dados e tomada de decisão
+- **Integrações e software sob medida:** APIs, conectores e ferramentas internas sob medida para cada operação
 
-## 🚀 Tecnologias que utilizo
+## Stack
 
-- **HTML5**
-- **CSS3**
-- **JavaScript (ES6+)**
-- **Tailwind CSS**
-- Noções de **React** e ecossistema moderno front-end
-- Git & GitHub para versionamento
+Python · Node.js · JavaScript · LLMs & Prompt Engineering · Agentes de IA · n8n / Make · APIs REST & Integrações · Git
 
-## 📚 Em constante evolução
+## Improve
 
-Estou sempre estudando e praticando:
-- JavaScript moderno
-- Componentização e reutilização de código
-- Boas práticas de UI e UX
-- Ferramentas modernas do ecossistema web
+Na Improve, empresa que fundei com mais dois sócios, lidero a área de tecnologia. Entregamos automação, melhoria de processos e soluções de software para que as equipes foquem no que gera resultado.
 
-## 💻 O que você encontra aqui
+## Formação
 
-Neste GitHub você vai ver:
-- Projetos front-end
-- Portfólio pessoal
-- Experimentos com layout, animações e responsividade
-- A evolução real do meu aprendizado, commit por commit
+Graduando em Sistemas de Informação.
 
-## 🎯 Objetivo
+## Contato
 
-Meu objetivo é crescer como desenvolvedor front-end, contribuindo com projetos reais, aprendendo continuamente e criando interfaces que façam sentido para pessoas — não só para máquinas.
+📧 bruno@socdefense.com
 
 ![giphy](https://github.com/user-attachments/assets/1593b83b-31be-48d2-aa7f-ce282ee4586c)
-
-
