@@ -4,7 +4,7 @@
 
 Construo software e automações que eliminam trabalho manual e repetitivo. Gosto de entender o processo antes de escrever código, para resolver o problema certo.
 
-## 🚀 Projeto principal: [Ápice Clips](https://apiceclips.com)
+## Projeto principal: [Ápice Clips](https://apiceclips.com)
 
 Plataforma SaaS que acompanha lives, identifica os melhores momentos pela reação do chat e gera cortes verticais legendados, prontos para publicar. Repositório privado.
 
