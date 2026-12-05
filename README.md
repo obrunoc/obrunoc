@@ -1,27 +1,22 @@
 # Bruno Carvalho
 
-**CTO e sócio na Improve** · Desenvolvimento, Inteligência Artificial e Automação de Processos
+**Desenvolvimento de Software · Inteligência Artificial · Automação**
 
-Ajudo empresas a operar com mais eficiência. Mapeio processos, identifico gargalos e construo automações e soluções de software que eliminam trabalho manual e repetitivo.
+Construo software e automações que eliminam trabalho manual e repetitivo. Gosto de entender o processo antes de escrever código, para resolver o problema certo.
 
-## Atuação
+## O que faço
 
-- **Automação de processos:** fluxos que integram sistemas e executam tarefas operacionais sem intervenção manual
-- **Melhoria de processos:** diagnóstico da operação, redesenho de fluxos e redução de retrabalho
-- **IA aplicada:** uso de LLMs e agentes de IA para atendimento, análise de dados e tomada de decisão
-- **Integrações e software sob medida:** APIs, conectores e ferramentas internas sob medida para cada operação
+- **Automação:** fluxos que integram sistemas e executam tarefas operacionais
+- **IA aplicada:** LLMs e agentes de IA para atendimento e análise de dados
+- **Integrações e software sob medida:** APIs, conectores e ferramentas internas
 
 ## Stack
 
-Python · Node.js · JavaScript · LLMs & Prompt Engineering · Agentes de IA · n8n / Make · APIs REST & Integrações · Git
-
-## Improve
-
-Na Improve, empresa que fundei com mais dois sócios, lidero a área de tecnologia. Entregamos automação, melhoria de processos e soluções de software para que as equipes foquem no que gera resultado.
+Python · Node.js · JavaScript · LLMs & Prompt Engineering · Agentes de IA · n8n / Make · APIs REST · Git
 
 ## Formação
 
-Graduando em Sistemas de Informação.
+Bacharelado em Sistemas de Informação, Uninter (em andamento).
 
 ## Contato
 
