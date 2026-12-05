@@ -26,8 +26,8 @@ Plataforma SaaS que acompanha lives, identifica os melhores momentos pela reaç�
 
 **Desafios de engenharia**
 
-- Processamento por live **33% mais rápido** em teste, com leituras paralelas e YOLOX na GPU, sem alterar o resultado
-- Fila sobreposta (preparo na GPU, codificação na CPU): mais **24%** de ganho no mesmo teste
+- **33% menos tempo** de processamento em uma live de teste, com leituras paralelas e YOLOX na GPU, mantendo o mesmo resultado
+- Fila sobreposta (preparo na GPU, codificação na CPU): **24% menos tempo** em medição posterior, com vídeos idênticos byte a byte
 - Verificação automática de qualidade que rejeita cortes com barras pretas, com testes no pre-push
 
 ## O que faço
